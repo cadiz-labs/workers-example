@@ -1,0 +1,13 @@
+{
+    "$schema": "./node_modules/wrangler/config-schema.json",
+    "name": "cloudflare-vite-get-started",
+    // Set this to today's date
+    "compatibility_date": "2026-12-14",
+    "main": "./worker/index.ts",
+    "upload_source_maps": true,
+    "assets": {
+        "not_found_handling": "single-page-application",
+        // Las rutas /api/* siempre las atiende el Worker (también en navegación directa)
+        "run_worker_first": ["/api/*"]
+    }
+}
