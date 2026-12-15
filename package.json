@@ -1,5 +1,5 @@
 {
-  "name": "cloudflare-vite-get-started",
+  "name": "example-one",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,7 +9,7 @@
     "lint": "oxlint",
     "preview": "npm run build && vite preview",
     "deploy": "npm run build && wrangler deploy",
-    "cf-typegen": "wrangler types"
+    "cf-typegen": "wrangler tyes"
   },
   "dependencies": {
     "react": "^19.3.1",
